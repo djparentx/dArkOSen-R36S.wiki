@@ -1,4 +1,4 @@
-# Networking
+# Network Managers
 
 dArkOSen uses **Wi-Fi Manager** and **BT Manager** as its connectivity management tools.
 
