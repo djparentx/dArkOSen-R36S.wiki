@@ -159,7 +159,7 @@ Credit is given to the original authors where applicable.
 
 dArkOSen is not intended to become a completely independent operating system.
 
-It does **not** attempt to replace the dArkOS emulator stack, redesign EmulationStation, or maintain independent versions of every component inherited from dArkOS.
+It does **not** attempt to replace the dArkOS emulator stack or maintain independent versions of every component inherited from dArkOS.
 
 This distinction is important.
 
