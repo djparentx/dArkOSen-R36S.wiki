@@ -1,4 +1,4 @@
-# Dual SD Cards
+# Split Decision
 
 dArkOSen supports using the console's second SD card slot for ROM storage.
 
