@@ -9,6 +9,9 @@ dArkOSen focuses on the areas where genuine R36 devices need additional work: ha
 
 The project is maintained by **djparentx** and is built from dArkOS, with changes and additions developed specifically around the R36 platform.
 
+
+<img width="600" height="600" alt="intro" src="https://github.com/user-attachments/assets/f2bfa284-2624-4afa-832e-cb46f7dd6582" />
+
 ---
 
 ## What dArkOSen Is
