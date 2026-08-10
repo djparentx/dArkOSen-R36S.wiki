@@ -1,3 +1,5 @@
+# Networking
+
 dArkOSen uses **Wi-Fi Manager** and **BT Manager** as its connectivity management tools.
 
 These are the two connectivity scripts included with dArkOSen and are intended to cover the normal Wi-Fi and Bluetooth requirements of the system. There is no need to install a separate Wi-Fi or Bluetooth management solution.
