@@ -39,3 +39,13 @@ System hotkeys are global and always active. The system hotkeys are also univers
 | Rewind | Select + D-Pad Left |
 | Frame Advance | Select + D-Pad Up |
 | Screenshot | Select + L3 |
+
+
+## Mupen64Plus Hotkeys
+
+| FUNCTION | HOTKEY COMBO |
+| :--- | :--- |
+| Quit Mupen64Plus | Start + Select  |
+| Save State | Select + R2 |
+| Load State | Select + L2 |
+| Pause | Select + A |
