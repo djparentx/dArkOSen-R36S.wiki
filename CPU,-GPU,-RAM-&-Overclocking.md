@@ -19,6 +19,8 @@ The two tools can coexist. Persistent CPU Manager settings do not prevent R36 Tu
 
 dArkOSen uses a custom RK3326 kernel configuration with additional CPU frequency support.
 
+It was very much inspired by teacupx's [dArkOS CPU Overclock](https://github.com/teacupx/overclock-r36s) and finished with help from the repository for [Arkos4Clone](https://github.com/lcdyk0517/arkos4clone). Pretty much all credit should go to those sources, their methods were implemented in dArkOSen's kernel. The OC kernel I designed really pushed performance but would have cooked a lot of CPUs if people weren't careful. This version is far safer. They deserve a thank you.
+
 The standard dArkOS CPU configuration is constrained by the CPU's device-tree configuration and the silicon-bin information reported by the SoC.
 
 dArkOSen modifies this system so that additional frequency points can be made available on supported hardware.
