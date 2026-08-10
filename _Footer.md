@@ -1,3 +1,3 @@
-dArkOSen is a passion project born out of love for the R36S. If you appreciate what I do and want to support the project you can show that support by buying me a coffee. Proceeds literally go towards coffee, anything left over helps fund the cost of SD cards and other expenses involved with development.
+dArkOSen is a passion project born out of love for the R36S. If you appreciate what I do and want to support the project you can show that support by buying me a coffee. Proceeds help fund the cost of SD cards and other expenses involved with development.
 
 <a href='https://ko-fi.com/O8Z424G15Y' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi1.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
