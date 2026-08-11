@@ -7,10 +7,10 @@
 - [Emulators](https://github.com/djparentx/dArkOSen-R36S/wiki/Emulators)
 - [Hotkeys](https://github.com/djparentx/dArkOSen-R36S/wiki/Hotkeys)
 - [Migration](https://github.com/djparentx/dArkOSen-R36S/wiki/System-Migration)
-- [Recovery](https://github.com/djparentx/dArkOSen-R36S/wiki/Recovery-Script)
+- [Recovery](https://github.com/djparentx/dArkOSen-R36S/wiki/System-Recovery)
 - [Root Access](https://github.com/djparentx/dArkOSen-R36S/wiki/System-Wide-Root-Access)
 - [Dual SD Cards](https://github.com/djparentx/dArkOSen-R36S/wiki/Dual-SD-Cards)
-- [Contributors](https://github.com/djparentx/dArkOSen-R36S/wiki/Contribution-Credits)
+- [Contributors](https://github.com/djparentx/dArkOSen-R36S/wiki/Contributors)
 - [Music Credits](https://github.com/djparentx/dArkOSen-R36S/wiki/Music-Credits)
 
 ## dArkOSen Tools
