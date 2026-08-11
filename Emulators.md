@@ -40,7 +40,7 @@ dArkOSen inherits its emulator stack from dArkOS. Most systems run through **Ret
 - **Notes:** standalone build used over the RetroArch PS1 cores for better performance/accuracy on RK3326.
 
 ---
--
+
 # PPSSPP (PlayStation Portable)
 
 [github.com/hrydgard/ppsspp](https://github.com/hrydgard/ppsspp)
