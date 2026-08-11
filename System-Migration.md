@@ -1,5 +1,3 @@
-# R36 Backup and Migration Assistant
-
 dArkOSen includes the **R36 Backup and Migration Assistant** for moving your configuration and game saves to a new dArkOSen installation or another compatible R36 system.
 
 [R36 Backup and Migration Assistant — Releases](https://github.com/djparentx/R36-Backup-and-Migration-Assistant/releases/tag/v1.0)
@@ -10,7 +8,7 @@ It is designed to make migration between operating-system installations as simpl
 
 ---
 
-## Create the Backup
+# Create the Backup
 
 The Backup and Migration Assistant must be run on the **system you are migrating from**.
 
@@ -32,7 +30,7 @@ The Assistant packages the selected data into a backup ZIP.
 
 ---
 
-## Restore to the New System
+# Restore to the New System
 
 After creating the backup:
 
