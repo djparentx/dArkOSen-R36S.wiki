@@ -10,8 +10,8 @@ System hotkeys are global and always active. The system hotkeys are also univers
 | :--- | :--- |
 | Brightness Up | Hotkey + D-Pad Up |
 | Brightness Down | Hotkey + D-Pad Down |
-| Gamma Up | Hotkey + D-Pad Right |
-| Gamma Down | Hotkey + D-Pad Left |
+| Gamma Up* | Hotkey + D-Pad Right |
+| Gamma Down* | Hotkey + D-Pad Left |
 | Volume Up | Hotkey + R1 |
 | Volume Down | Hotkey + L1 |
 | Safe Shutdown | Hotkey + Power |
@@ -19,6 +19,8 @@ System hotkeys are global and always active. The system hotkeys are also univers
 | Battery Level | Select + R3 |
 | Toggle Wifi | Select + L1 |
 | Toogle Bluetooth | Select + R1 |
+
+\* Gamma adjustments made using hotkeys always reset to the default setting after a reboot.
 
 ---
 
