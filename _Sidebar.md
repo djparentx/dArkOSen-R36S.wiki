@@ -2,7 +2,7 @@
 
 - [Introduction](https://github.com/djparentx/dArkOSen-R36S/wiki)
 - [Installation](https://github.com/djparentx/dArkOSen-R36S/wiki/Installation)
-- [Overclocking](https://github.com/djparentx/dArkOSen-R36S/wiki/CPU,-GPU-and-RAM)
+- [CPU, GPU & RAM](https://github.com/djparentx/dArkOSen-R36S/wiki/CPU,-GPU-and-RAM)
 - [Connectivity](https://github.com/djparentx/dArkOSen-R36S/wiki/Connectivity)
 - [Emulators](https://github.com/djparentx/dArkOSen-R36S/wiki/Emulators)
 - [Hotkeys](https://github.com/djparentx/dArkOSen-R36S/wiki/Hotkeys)
