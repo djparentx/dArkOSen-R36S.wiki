@@ -4,6 +4,7 @@
 - [Installation](https://github.com/djparentx/dArkOSen-R36S/wiki/Installation)
 - [CPU, GPU & RAM](https://github.com/djparentx/dArkOSen-R36S/wiki/CPU,-GPU-and-RAM)
 - [Connectivity](https://github.com/djparentx/dArkOSen-R36S/wiki/Connectivity)
+- [dArkOSen Utilities](https://github.com/djparentx/dArkOSen-R36S/wiki/dArkOSen-Utilities)
 - [Emulators](https://github.com/djparentx/dArkOSen-R36S/wiki/Emulators)
 - [Hotkeys](https://github.com/djparentx/dArkOSen-R36S/wiki/Hotkeys)
 - [Migration](https://github.com/djparentx/dArkOSen-R36S/wiki/System-Migration)
