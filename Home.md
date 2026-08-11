@@ -1,16 +1,14 @@
 # Welcome to the dArkOSen-R36S wiki!
 
-
 **dArkOSen is a community-maintained, light fork of dArkOS for genuine R36-family devices.**
 
 It is not intended to replace dArkOS with something fundamentally different. The goal is simple: **make dArkOS better on genuine hardware without changing what dArkOS is.**
 
 dArkOSen focuses on the areas where genuine R36 devices need additional work: hardware compatibility, system stability, performance, usability, and tools for users who want more control over their device.
 
+<img width="600" height="600" alt="intro" src="https://github.com/user-attachments/assets/f2bfa284-2624-4afa-832e-cb46f7dd6582" />
+
 The project is maintained by **djparentx** and is built from dArkOS, with changes and additions developed specifically around the R36 platform.
-
-
-<img width="500" height="500" alt="intro" src="https://github.com/user-attachments/assets/f2bfa284-2624-4afa-832e-cb46f7dd6582" />
 
 ---
 
