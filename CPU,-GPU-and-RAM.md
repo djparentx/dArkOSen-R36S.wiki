@@ -1,4 +1,4 @@
-# CPU, GPU and RAM Management
+# Manage Performance
 
 dArkOSen includes a custom kernel configuration that provides additional CPU performance headroom, along with two tools for controlling the system's CPU, GPU, and memory settings:
 
