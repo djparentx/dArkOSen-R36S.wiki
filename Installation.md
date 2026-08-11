@@ -1,6 +1,4 @@
-# Installation
-
-## Read this first
+# Read this first
 
 **_Rufus is the only supported software for flashing dArkOSen._**
 
