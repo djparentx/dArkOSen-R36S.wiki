@@ -6,7 +6,7 @@ Both are controller-friendly system tools designed specifically around the R36 p
 
 ---
 
-## Wi-Fi Manager
+# Wi-Fi Manager
 
 [Wi-Fi Manager — Releases](https://github.com/djparentx/Wi-Fi-Manager/releases?utm_source=chatgpt.com)
 
@@ -39,7 +39,7 @@ Do not install competing Wi-Fi management scripts over it. Multiple scripts atte
 
 ---
 
-## Bluetooth Manager
+# Bluetooth Manager
 
 [BT Manager — Releases](https://github.com/djparentx/BT-Manager/releases?utm_source=chatgpt.com)
 
