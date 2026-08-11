@@ -1,5 +1,3 @@
-# Welcome to the dArkOSen-R36S wiki!
-
 **dArkOSen is a community-maintained, light fork of dArkOS for genuine R36-family devices.**
 
 It is not intended to replace dArkOS with something fundamentally different. The goal is simple: **make dArkOS better on genuine hardware without changing what dArkOS is.**
