@@ -2,7 +2,7 @@ dArkOSen inherits its emulator stack from dArkOS. Most systems run through **Ret
 
 ---
 
-## RetroArch
+# RetroArch
 
 [github.com/libretro/RetroArch](https://github.com/libretro/RetroArch) · [retroarch.com](https://www.retroarch.com/)
 
@@ -13,13 +13,13 @@ dArkOSen inherits its emulator stack from dArkOS. Most systems run through **Ret
 
 ---
 
-## DraStic (Nintendo DS)
+# DraStic (Nintendo DS)
 
 - **File formats:** `.nds`
 - **BIOS required:** no — uses HLE, no real DS BIOS needed
 - **Notes:** stock DraStic. Closed-source, no public repo — distributed as a prebuilt binary. Menu and display layout options are limited compared to Advanced DraStic below.
 
-## Advanced DraStic (Nintendo DS) — dArkOSen addition
+# Advanced DraStic (Nintendo DS) — dArkOSen addition
 
 [github.com/trngaje/advanced_drastic](https://github.com/trngaje/advanced_drastic)
 
@@ -29,7 +29,7 @@ dArkOSen inherits its emulator stack from dArkOS. Most systems run through **Ret
 
 ---
 
-## DuckStation (PlayStation 1) [currently not working]
+# DuckStation (PlayStation 1) [currently not working]
 
 [github.com/stenzek/duckstation](https://github.com/stenzek/duckstation)
 
@@ -37,7 +37,7 @@ dArkOSen inherits its emulator stack from dArkOS. Most systems run through **Ret
 - **BIOS required:** yes — real PSX BIOS file required, not shippable (Sony copyright), user must supply their own
 - **Notes:** standalone build used over the RetroArch PS1 cores for better performance/accuracy on RK3326.
 
-## PPSSPP (PlayStation Portable)
+# PPSSPP (PlayStation Portable)
 
 [github.com/hrydgard/ppsspp](https://github.com/hrydgard/ppsspp)
 
@@ -45,7 +45,7 @@ dArkOSen inherits its emulator stack from dArkOS. Most systems run through **Ret
 - **BIOS required:** no — has a built-in HLE implementation, no real PSP firmware needed
 - **Notes:** runs as standalone rather than through RetroArch's core for performance.
 
-## Mupen64Plus (Nintendo 64)
+# Mupen64Plus (Nintendo 64)
 
 [github.com/mupen64plus](https://github.com/mupen64plus)
 
@@ -53,7 +53,7 @@ dArkOSen inherits its emulator stack from dArkOS. Most systems run through **Ret
 - **BIOS required:** no — HLE RSP/RDP, no real N64 BIOS needed
 - **Notes:** limited performance on RK3326, expect compromises on demanding titles.
 
-## Flycast (Dreamcast / NAOMI / Atomiswave)
+# Flycast (Dreamcast / NAOMI / Atomiswave)
 
 [github.com/flyinghead/flycast](https://github.com/flyinghead/flycast)
 
@@ -61,7 +61,7 @@ dArkOSen inherits its emulator stack from dArkOS. Most systems run through **Ret
 - **BIOS required:** yes — Dreamcast BIOS + flash image required for full compatibility; NAOMI/Atomiswave need their own BIOS sets
 - **Notes:** standalone build, better compatibility than the RetroArch reicast/flycast cores on this hardware.
 
-## Yaba Sanshiro (Sega Saturn)
+# Yaba Sanshiro (Sega Saturn)
 
 [github.com/devmiyax/yabasanshiro](https://github.com/devmiyax/yabasanshiro)
 
@@ -69,7 +69,7 @@ dArkOSen inherits its emulator stack from dArkOS. Most systems run through **Ret
 - **BIOS required:** no — has HLE BIOS, real BIOS optional for better compatibility
 - **Notes:** improved performance over RetroArch Saturn cores on RK3326.
 
-## retrorun (lightweight libretro frontend)
+# retrorun (lightweight libretro frontend)
 
 [github.com/AmberELEC/retrorun](https://github.com/AmberELEC/retrorun)
 
@@ -78,7 +78,7 @@ dArkOSen inherits its emulator stack from dArkOS. Most systems run through **Ret
 - **BIOS required:** depends on the wrapped core
 - **Notes:** not a standalone emulator in its own right — it's a lighter-weight launcher for libretro cores on lower-spec devices, used where a full RetroArch session is too heavy.
 
-## GZDoom / LZDoom (Doom engine source ports)
+# GZDoom / LZDoom (Doom engine source ports)
 
 - GZDoom: [github.com/ZDoom/gzdoom](https://github.com/ZDoom/gzdoom)
 - LZDoom: [github.com/drfrag666/gzdoom](https://github.com/drfrag666/gzdoom)
@@ -86,7 +86,7 @@ dArkOSen inherits its emulator stack from dArkOS. Most systems run through **Ret
 - **BIOS required:** no
 - **Notes:** LZDoom is the lighter-weight fork of GZDoom, better suited to weaker RK3326 hardware. GZDoom has more features but higher requirements.
 
-## eCWolf (Wolfenstein 3D engine)
+# eCWolf (Wolfenstein 3D engine)
 
 [maniacsvault.net/ecwolf](https://maniacsvault.net/ecwolf/)
 
@@ -94,7 +94,7 @@ dArkOSen inherits its emulator stack from dArkOS. Most systems run through **Ret
 - **BIOS required:** no
 - **Notes:** single binary handles Wolfenstein 3D, Spear of Destiny, and Super 3D Noah's Ark provided you supply the original game data.
 
-## Hypseus Singe (LaserDisc / Dragon's Lair, Space Ace, etc.)
+# Hypseus Singe (LaserDisc / Dragon's Lair, Space Ace, etc.)
 
 [github.com/DirtBagXon/hypseus-singe](https://github.com/DirtBagXon/hypseus-singe)
 
@@ -102,7 +102,7 @@ dArkOSen inherits its emulator stack from dArkOS. Most systems run through **Ret
 - **BIOS required:** no
 - **Notes:** LaserDisc arcade emulation is picky about video asset format — single continuous video files vs. per-scene clip sets aren't interchangeable depending on the build's seek engine.
 
-## fake08 (PICO-8)
+# fake08 (PICO-8)
 
 [github.com/jtothebell/fake08](https://github.com/jtothebell/fake08)
 
@@ -110,7 +110,7 @@ dArkOSen inherits its emulator stack from dArkOS. Most systems run through **Ret
 - **BIOS required:** no
 - **Notes:** open-source PICO-8 fantasy console player, not the official (paid) PICO-8 runtime.
 
-## ScummVM (point-and-click adventure engine)
+# ScummVM (point-and-click adventure engine)
 
 [github.com/scummvm/scummvm](https://github.com/scummvm/scummvm) · [scummvm.org](https://www.scummvm.org/)
 
@@ -120,6 +120,6 @@ dArkOSen inherits its emulator stack from dArkOS. Most systems run through **Ret
 
 ---
 
-### BIOS files
+## BIOS files
 
 Shared BIOS directory: `/roms/bios/`. Required for: PS1 (DuckStation, and RetroArch PS1 cores), Sega CD (RetroArch), Dreamcast/NAOMI/Atomiswave (Flycast), and improves compatibility (optional) for Saturn (Yaba Sanshiro). None of these are shippable with the OS — dArkOSen doesn't include copyrighted BIOS files in any release, you must supply your own.
