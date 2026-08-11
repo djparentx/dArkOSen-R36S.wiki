@@ -1,15 +1,4 @@
-## dArkOSen Wiki
-
-- [Introduction](Introduction)
-- [Installation](Installation)
-- [Connectivity](Connectivity)
-- [CPU, GPU & RAM](CPU-GPU-and-RAM)
-- [Dual SD Cards](Dual-SD-Cards)
-- [Recovery System](Recovery-System)
-- [Root Access Warning](Root-Access-Warning)
-- [Music Credits](Music-Credits)
-
-## Tools
+## dArkOSen Tools
 
 - [Wi-Fi Manager](https://github.com/djparentx/Wi-Fi-Manager/releases)
 - [BT Manager](https://github.com/djparentx/BT-Manager/releases)
