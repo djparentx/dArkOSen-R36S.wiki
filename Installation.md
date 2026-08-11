@@ -6,7 +6,7 @@
 
 **Rufus is the only supported software for flashing dArkOSen.**
 
-and one last time,
+And one last time,
 
 **Rufus is the only supported software for flashing dArkOSen.**
 
