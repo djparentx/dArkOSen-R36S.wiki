@@ -2,13 +2,13 @@
 
 ## Read this first
 
-**Rufus is the only supported software for flashing dArkOSen.**
+**_Rufus is the only supported software for flashing dArkOSen._**
 
-**Rufus is the only supported software for flashing dArkOSen.**
+**_Rufus is the only supported software for flashing dArkOSen._**
 
 And one last time,
 
-**Rufus is the only supported software for flashing dArkOSen.**
+**_Rufus is the only supported software for flashing dArkOSen._**
 
 This is not a recommendation. It is a support requirement.
 
