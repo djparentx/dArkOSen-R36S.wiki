@@ -4,6 +4,12 @@
 
 **Rufus is the only supported software for flashing dArkOSen.**
 
+**Rufus is the only supported software for flashing dArkOSen.**
+
+and one last time,
+
+**Rufus is the only supported software for flashing dArkOSen.**
+
 This is not a recommendation. It is a support requirement.
 
 If you flash dArkOSen with another application and the resulting installation behaves incorrectly, the first troubleshooting step is to **reflash the image using Rufus before reporting or troubleshooting any other problem.**
