@@ -1,5 +1,3 @@
-# Recovery System
-
 dArkOSen includes a boot-time recovery system designed to provide a way back into the system when something has been broken badly enough that the normal user interface cannot be used.
 
 The recovery system consists of a small **systemd oneshot service** and a recovery checker that runs very early during boot.
