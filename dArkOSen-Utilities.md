@@ -1,5 +1,3 @@
-# dArkOSen Utilities
-
 dArkOSen includes a collection of utilities developed specifically for the dArkOSen environment.
 
 These are not intended to be standalone Linux utilities or portable scripts. Many depend on the files, directory structure, configuration, services, packages, or other components included with dArkOSen. Required dependencies are included with the operating system where necessary.
