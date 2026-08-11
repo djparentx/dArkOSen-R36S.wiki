@@ -1,3 +1,15 @@
+# dArkOSen Wiki
+
+- [Introduction](https://github.com/djparentx/dArkOSen-R36S/wiki)
+- [Installation](https://github.com/djparentx/dArkOSen-R36S/wiki/Installation)
+- [Overclocking](https://github.com/djparentx/dArkOSen-R36S/wiki/CPU,-GPU-and-RAM)
+- [Connectivity](https://github.com/djparentx/dArkOSen-R36S/wiki/Connectivity)
+- [Emulators](https://github.com/djparentx/dArkOSen-R36S/wiki/Emulators)
+- [Hotkeys](https://github.com/djparentx/dArkOSen-R36S/wiki/Hotkeys)
+- [Migration](https://github.com/djparentx/dArkOSen-R36S/wiki/System-Migration)
+- [Recovery](https://github.com/djparentx/dArkOSen-R36S/wiki/Recovery-Script)
+- [Dual SD Cards](https://github.com/djparentx/dArkOSen-R36S/wiki/Dual-SD-Cards)
+
 ## dArkOSen Tools
 
 - [Wi-Fi Manager](https://github.com/djparentx/Wi-Fi-Manager/releases)
