@@ -1,5 +1,3 @@
-# Split Decision
-
 dArkOSen supports using the console's second SD card slot for ROM storage.
 
 The included **SYSTEMS Manager** is pre-installed in the `System` folder and manages which SD card is used for each system.
@@ -8,7 +6,7 @@ The included **SYSTEMS Manager** is pre-installed in the `System` folder and man
 
 ---
 
-## Why SYSTEMS Manager is necessary
+# Why SYSTEMS Manager is necessary
 
 The version of EmulationStation used by dArkOS does not understand the dual-SD configuration mechanism that was used by ArkOS.
 
