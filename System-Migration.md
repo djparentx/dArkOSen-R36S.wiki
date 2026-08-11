@@ -32,7 +32,7 @@ The Assistant packages the selected data into a backup ZIP.
 
 ---
 
-# Restore to the New System
+## Restore to the New System
 
 After creating the backup:
 
@@ -53,7 +53,7 @@ This means that EmulationStation configuration, themes, emulator settings, game 
 
 ---
 
-# Migration Workflow
+## Migration Workflow
 
 The basic migration process is:
 
@@ -88,7 +88,7 @@ Settings and saves restored
 
 ---
 
-# Verify Before Deleting the Source
+## Verify Before Deleting the Source
 
 **Do not immediately delete or reformat the old system.**
 
@@ -113,7 +113,7 @@ Once the new installation has been fully checked, the old system can be repurpos
 
 ---
 
-# What the Assistant Does Not Do
+## What the Assistant Does Not Do
 
 The Backup and Migration Assistant is intended to migrate **configuration and user data**, not to clone the operating system itself.
 
