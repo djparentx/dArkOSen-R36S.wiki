@@ -4,7 +4,7 @@ The project would not exist in its current form without the work that came befor
 
 ---
 
-## southoz
+# southoz
 
 **@southoz**
 
@@ -24,7 +24,7 @@ More importantly, **dArkOSen was inspired in large part by southoz's work**.
 
 ---
 
-## Jason3x
+# Jason3x
 
 **@Jason3x**
 
@@ -39,7 +39,7 @@ The Realtek driver work has been particularly useful for supporting the range of
 
 ---
 
-## lcdyk
+# lcdyk
 
 **@lcdyk0517**
 
@@ -49,7 +49,7 @@ The underlying CPU overclock work is based on lcdyk's work.
 
 ---
 
-## SjslTech
+# SjslTech
 
 **@SjslTech**
 
@@ -59,7 +59,7 @@ The fix addresses compatibility issues with PortMaster on dArkOS and is included
 
 ---
 
-## Christian Haitian
+# Christian Haitian
 
 **@christianhaitian**
 
@@ -71,7 +71,7 @@ dArkOSen is not intended to replace or compete with that work. It is a light for
 
 ---
 
-## zenmode-adri
+# zenmode-adri
 
 **@zenmode-adri**
 
