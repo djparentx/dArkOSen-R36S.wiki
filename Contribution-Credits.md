@@ -1,5 +1,3 @@
-# dArkOSen Contributors
-
 dArkOSen is built on the work of a number of people in the R36, ArkOS, and dArkOS communities.
 
 The project would not exist in its current form without the work that came before it, particularly the people who developed dArkOS, investigated R36 hardware, created tools, and shared solutions with the community.
