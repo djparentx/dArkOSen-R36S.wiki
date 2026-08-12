@@ -1,5 +1,7 @@
 dArkOSen inherits its emulator stack from dArkOS. Most systems run through **RetroArch** (libretro cores). A handful of systems run better as **standalone** emulators instead, and those are built and shipped separately. **Advanced DraStic** is a dArkOSen addition, not part of stock dArkOS.
 
+More information can be found in the **[dArkOS Emulator Wiki](https://github.com/christianhaitian/dArkOS/wiki/dArkOS-Emulators-and-Ports-information#emulators)**.
+
 ---
 
 # RetroArch
