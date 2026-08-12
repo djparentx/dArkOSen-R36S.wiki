@@ -6,7 +6,7 @@ I'm Dave, the developer behind dArkOSen. I started developing in April 2026, aro
 
 dArkOSen originally started as the **R36H ProMax Compatibility Project**. The goal was simple: bring dArkOS to the ProMax with a boot sector that could correctly load the larger boot logo required by the device.
 
-The eventual solution was something of a Frankenstein build, combining pieces from several developers, including ArkOS4Clone. As the project gained attention, I kept adding fixes and improvements to the setup tool. Eventually, people started asking for the same treatment for the R36S.
+The eventual solution was something of a Frankenstein build, combining pieces from several developers and builds, including ArkOS4Clone. As the project gained attention, I kept adding fixes and improvements to the setup tool. Eventually, people started asking for the same treatment for the R36S.
 
 That project became just as popular, so I consolidated the two into a single master build and called it **dArkOSen** - dArkOS, enhanced.
 
@@ -48,16 +48,16 @@ That doesn't mean I ask an AI to write something, paste the answer into dArkOSen
 
 When I started out, I was writing pseudo-code that was maybe 20% actual code and 80% English, then using Claude to translate my intentions into proper syntax. Now the ratio is closer to 90/10, with many of my projects now written entirely by me and AI primarily used for debugging or particularly complex problems. It literally saved me months of work on the Battery Calibration Tool.
 
-Even so, I wouldn't be able to maintain my current output and quality without the assistance of AI tools.
+I simply wouldn't be able to maintain my current output and level of quality without the assistance of AI tools.
 
 I can be pretty vocal about my dislike of *vibe coding*, so I think it's worth explaining the distinction as I see it.
 
 Nobody would judge a framer or carpenter for using a hammer. More importantly, no decent framer would hand the hammer a blueprint and let it decide how to build the house. Not even if it was the smartest hammer.
 
-That's how I see AI. **It's my hammer. I'm still the builder.**
+That's how I see AI. **It's my hammer. And just a hammer. I'm still the builder.**
 
 I use it to help me learn, investigate problems, write and review code, and get through the tedious parts of development faster. But I decide what gets built, I need to understand what I'm changing, and I test the results on actual hardware. When something breaks, it's still my problem to understand and fix.
 
 The difference is that my hammer lets me put down a lot more nails than I could manage on my own.
 
-Four months ago I barely knew what Bash was. Today I'm maintaining an operating-system project used by thousands of people. AI has been a big part of how I got here, but **I still had to learn how the machine works for myself.**
+Four months ago I barely knew what Bash was. Today I'm maintaining an operating-system project and an ecosystem of scripts used by thousands of people. AI has been a big part of how I got here, but **I still had to learn how the machine works for myself.**
