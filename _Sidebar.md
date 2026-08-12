@@ -16,7 +16,7 @@
 - [Music Credits](https://github.com/djparentx/dArkOSen-R36S/wiki/Music-Credits)
 - [About dArkOSen](https://github.com/djparentx/dArkOSen-R36S/wiki/About-dArkOSen)
 
-## dArkOSen Tools
+## dArkOSen Scripts
 
 - [Wi-Fi Manager](https://github.com/djparentx/Wi-Fi-Manager/releases)
 - [BT Manager](https://github.com/djparentx/BT-Manager/releases)
