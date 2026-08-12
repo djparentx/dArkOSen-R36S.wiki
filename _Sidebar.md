@@ -13,6 +13,7 @@
 - [Dual SD Cards](https://github.com/djparentx/dArkOSen-R36S/wiki/Dual-SD-Cards)
 - [Contributors](https://github.com/djparentx/dArkOSen-R36S/wiki/Contributors)
 - [Music Credits](https://github.com/djparentx/dArkOSen-R36S/wiki/Music-Credits)
+- [About dArkOSen](https://github.com/djparentx/dArkOSen-R36S/wiki/About-dArkOSen)
 
 ## dArkOSen Tools
 
