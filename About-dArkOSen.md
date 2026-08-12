@@ -18,7 +18,7 @@ Today, dArkOSen is a unified build designed to install across genuine supported 
 
 Interestingly, dArkOSen has already reached the point where it would have been considered *finished* if this were still only my personal project.
 
-The original goals have been met: custom hotkeys, faster boot times, countless system stability repairs, and -perhaps most importantly- the feeling that the system is polished and that things should simply work the way you expect them to.
+The original goals have been met: custom hotkeys, faster boot times, countless system stability repairs, and -perhaps most importantly- the feeling that the system is polished and that things should simply work the way you expect them to on the R36S.
 
 At this point, continued development isn't really about solving problems that I personally need solved. It's about making the experience better for everyone using dArkOSen.
 
