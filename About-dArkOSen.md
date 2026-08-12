@@ -8,7 +8,7 @@ dArkOSen originally started as the **R36H ProMax Compatibility Project**. The go
 
 The eventual solution was something of a Frankenstein build, combining pieces from several developers, including ArkOS4Clone. As the project gained attention, I kept adding fixes and improvements to the setup tool. Eventually, people started asking for the same treatment for the R36S.
 
-That project became just as popular, so I consolidated the two into a single master build and called it **dArkOSen** — dArkOS, enhanced.
+That project became just as popular, so I consolidated the two into a single master build and called it **dArkOSen** - dArkOS, enhanced.
 
 The idea became simple: **one build to rule them all.**
 
@@ -18,7 +18,7 @@ Today, dArkOSen is a unified build designed to install across genuine supported 
 
 Interestingly, dArkOSen has already reached the point where it would have been considered *finished* if this were still only my personal project.
 
-The original goals have been met: custom hotkeys, faster boot times, countless system stability repairs, and—perhaps most importantly—the feeling that the system is polished and that things should simply work the way you expect them to.
+The original goals have been met: custom hotkeys, faster boot times, countless system stability repairs, and -perhaps most importantly- the feeling that the system is polished and that things should simply work the way you expect them to.
 
 At this point, continued development isn't really about solving problems that I personally need solved. It's about making the experience better for everyone using dArkOSen.
 
@@ -32,11 +32,11 @@ I enjoy building things, solving problems, and learning along the way. But devel
 
 If the project continues to be useful to people, I'd like to keep improving it. Support is one way of making that worthwhile.
 
-Buying me a coffee isn't going to fund a development team, but that's not really the point. Financial support is a tangible way of saying *“this was worth my time”* — and that carries considerably more weight than words alone.
+Buying me a coffee isn't going to fund a development team, but that's not really the point. Financial support is a tangible way of saying *“this was worth my time”* - and that carries considerably more weight than words alone.
 
 If dArkOSen has made your device better, solved a problem for you, or simply saved you some time, and you'd like to help keep development going, consider buying me a coffee.
 
-**It helps keep me motivated to see what I can break—and then figure out how to fix it.**
+**It helps keep me motivated to see what I can break-and then figure out how to fix it.**
 
 [<img width="500" height="250" alt="ChatGPT Image Aug 11, 2026, 10_52_38 AM" src="https://github.com/user-attachments/assets/8680b713-26ad-4d3a-90ea-da1b27a0fe93" />](https://ko-fi.com/O8Z424G15Y)
 
