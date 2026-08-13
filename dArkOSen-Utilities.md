@@ -22,7 +22,7 @@ BatteryPlus Mode Switcher changes the BatteryPlus operating mode between **volta
 
 The utility is provided for dArkOSen installations using BatteryPlus and allows the user to switch between the two available modes without manually changing the underlying configuration.
 
-More information about [BatteryPlus](https://github.com/Mikhailzrick/knubat.components) is available from its upstream project:
+More information about BatteryPlus is available from its upstream project:
 
 [BatteryPlus](https://github.com/Mikhailzrick/knubat.components)
 
