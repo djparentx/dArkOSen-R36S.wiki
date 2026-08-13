@@ -90,6 +90,8 @@ This is a boot-time setting and is independent of the normal volume controls use
 
 # R36 Joystick Deadzone Adjuster
 
+[R36 Joystick Deadzone Adjuster](https://github.com/djparentx/R36-Joystick-Deadzone-Adjuster/releases)
+
 R36 Joystick Deadzone Adjuster changes the joystick deadzone by modifying the `button-adc-deadzone` value in the device tree.
 
 Stock devices use a default value of **64 ADC**, which provides very little filtering and can make the analog stick extremely sensitive when it is being used as a directional control.
