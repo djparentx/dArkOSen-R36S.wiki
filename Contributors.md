@@ -22,6 +22,8 @@ The DTB Selector included with dArkOSen was originally borrowed from dArkOSRE. T
 
 More importantly, **dArkOSen was inspired in large part by southoz's work**.
 
+[<img width="165" height="28" alt="DONATE_ PAYPAL" src="https://github.com/user-attachments/assets/3a75e258-ca26-4c9e-8421-e4fce59e0e56" />](https://www.paypal.com/donate/?hosted_button_id=XSKKNR837CGE4)
+
 ---
 
 # Jason3x
@@ -37,6 +39,8 @@ The Realtek driver work has been particularly useful for supporting the range of
 
 [Jason3x — ES Icons Installer](https://github.com/Jason3x/ES-Icons-Installer)
 
+[<img width="234" height="28" alt="☕ BUY ME A COFFEE_ JASON3X" src="https://github.com/user-attachments/assets/0de30456-5db7-4dd3-9e1a-13c48882bc33" />](https://ko-fi.com/jason3x)
+
 ---
 
 # lcdyk
@@ -47,6 +51,8 @@ Credit for the original CPU overclock work incorporated into the dArkOSen custom
 
 The underlying CPU overclock work is based on lcdyk's work.
 
+[<img width="223" height="30" alt="68747470733a2f2f6b6f2d66692e636f6d2f696d672f676974687562627574746f6e5f736d2e737667" src="https://github.com/user-attachments/assets/e35c4dc5-b970-4df0-91f7-95cd93b0e365" />](https://ko-fi.com/lcdyk)
+
 ---
 
 # SjslTech
@@ -56,6 +62,8 @@ The underlying CPU overclock work is based on lcdyk's work.
 Credit for the **PortMaster fix for dArkOS** incorporated into dArkOSen.
 
 The fix addresses compatibility issues with PortMaster on dArkOS and is included as part of the dArkOSen installation.
+
+https://www.youtube.com/@SjslTech
 
 ---
 
@@ -69,6 +77,8 @@ dArkOSen is built on dArkOS and therefore stands on top of a substantial amount 
 
 dArkOSen is not intended to replace or compete with that work. It is a light fork intended to enhance dArkOS for genuine R36 hardware, a console family unsupported by dArkOS itself.
 
+[<img width="96" height="20" alt="Donate_ PayPal2" src="https://github.com/user-attachments/assets/623cb998-2356-4635-9eac-1a3577b5e18e" />](https://www.paypal.com/donate?hosted_button_id=RC72LJ4SSERSU)
+
 ---
 
 # zenmode-adri
@@ -78,6 +88,8 @@ dArkOSen is not intended to replace or compete with that work. It is a light for
 Creator of **[R36 Tuner](https://github.com/zenmode-adri/r36-tuner-next/releases)**, which is included in the dArkOSen ecosystem and provides runtime performance tuning for R36 devices.
 
 [R36 Tuner](https://github.com/zenmode-adri/r36-tuner-next/releases)
+
+[<img width="107" height="20" alt="Ko-fi_ Support" src="https://github.com/user-attachments/assets/c929844a-ee49-4110-8489-f2b3898f80be" />](https://ko-fi.com/zenmodeadri)
 
 ---
 
