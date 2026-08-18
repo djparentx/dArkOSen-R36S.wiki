@@ -19,7 +19,7 @@ More information can be found in the **[dArkOS Emulator Wiki](https://github.com
 
 - **File formats:** `.nds`
 - **BIOS required:** no — uses HLE, no real DS BIOS needed
-- **Notes:** stock DraStic. Closed-source, no public repo — distributed as a prebuilt binary. Menu and display layout options are limited compared to Advanced DraStic below.
+- **Notes:** stock DraStic. Closed-source, no public repo — distributed as a prebuilt binary. Menu and display layout options are limited.
 
 ---
 
@@ -29,7 +29,7 @@ More information can be found in the **[dArkOS Emulator Wiki](https://github.com
 
 - **File formats:** `.nds`
 - **BIOS required:** no — same HLE core as stock DraStic
-- **Notes:** drop-in replacement that hooks the stock DraStic binary via `LD_PRELOAD` (`libadvdrastic.so`), not a separate emulator binary. Adds a readable menu, multiple dual-screen display layout presets (side-by-side, rotated, picture-in-picture), and internal rumble support. This is what makes PiP layouts and full-speed 3D usable on R36 hardware for games like Mario Kart DS and Pokémon HeartGold.
+- **Notes:** drop-in replacement that hooks the stock DraStic binary via `LD_PRELOAD` (`libadvdrastic.so`), not a separate emulator binary.
 
 ---
 
