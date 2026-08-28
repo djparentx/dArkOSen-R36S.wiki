@@ -12,6 +12,7 @@ dArkOSen now features a new custom theme, RetroDark. RetroDark is based on Retro
   <img width="320" height="240" alt="dArkOSen-boot" src="https://github.com/user-attachments/assets/891604ef-3682-4e07-b70f-9be9964292df" />
   <img width="320" height="240" alt="system-view-640x480" src="https://github.com/user-attachments/assets/8c556c6b-eb05-4f01-906e-e9a95199e6ec" />
   <img width="320" height="240" alt="game-view 640x480" src="https://github.com/user-attachments/assets/923baf91-7581-4aa9-b3a8-b883bcdcdb98" />
+  <img width="320" height="240" alt="menu-view-640x480" src="https://github.com/user-attachments/assets/98956dc7-a29c-47a7-891f-9b3b56395d03" />
 </p>
 
 ---
