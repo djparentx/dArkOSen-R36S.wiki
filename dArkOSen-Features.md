@@ -4,6 +4,14 @@ Some features operate automatically in the background, while others are accessed
 
 ---
 
+# RetroDark Theme
+
+dArkOSen now features a new custom theme, RetroDark. RetroDark is based on RetroOz by @southoz with system logos from Art Book Next. It features new artwork, sounds and layouts. https://github.com/djparentx/es-theme-retrodark
+
+<img width="320" height="240" alt="system-view-640x480" src="https://github.com/user-attachments/assets/8c556c6b-eb05-4f01-906e-e9a95199e6ec" />
+
+---
+
 # RetroArch Fully Updated
 
 RetroArch is fully updated as part of the dArkOSen build rather than relying on the older RetroArch version from the base dArkOS image.
