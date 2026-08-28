@@ -6,7 +6,9 @@ It is not intended to replace dArkOS with something fundamentally different. The
 
 dArkOSen focuses on the areas where genuine R36 devices need additional work: hardware compatibility, system stability, performance, usability, and tools for users who want more control over their device.
 
-<img width="600" height="600" alt="intro" src="https://github.com/user-attachments/assets/f2bfa284-2624-4afa-832e-cb46f7dd6582" />
+<p align="center">
+  <img width="600" height="600" alt="intro" src="https://github.com/user-attachments/assets/f2bfa284-2624-4afa-832e-cb46f7dd6582" />
+</p>
 
 The project is maintained by **djparentx** and is built from dArkOS, with changes and additions developed specifically around the R36 platform.
 
