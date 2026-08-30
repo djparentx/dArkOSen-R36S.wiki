@@ -1,4 +1,4 @@
-# Emulation Station
+# EmulationStation
 
 dArkOSen uses a customized fork of [**EmulationStation-fcamod**](https://github.com/christianhaitian/EmulationStation-fcamod) by [@christianhaitian](https://github.com/christianhaitian), , with numerous additions and integrations specifically for dArkOSen.
 
