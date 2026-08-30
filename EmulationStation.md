@@ -4,6 +4,10 @@ dArkOSen uses a customized fork of [**EmulationStation-fcamod**](https://github.
 
 The EmulationStation interface has been expanded to provide access to many system-level settings and tools that previously required running scripts manually.
 
+<p align="center">
+<img width="480" height="360" alt="main-menu" src="https://github.com/user-attachments/assets/7feeb6f7-8491-4972-a96f-1b4468697b43" />
+</p>
+
 ---
 
 ## ⚠️ Updating dArkOSen
@@ -33,7 +37,7 @@ The `Update.sh` script has been moved to:
 A **Gamma** slider has been added to **Display Settings**, allowing the display's gamma level to be adjusted directly from EmulationStation.
 
 <p align="center">
-<img width="320" height="240" alt="display-settings" src="https://github.com/user-attachments/assets/1894f031-0060-48d2-b09b-6cd509060105" />
+<img width="480" height="360" alt="display-settings" src="https://github.com/user-attachments/assets/1894f031-0060-48d2-b09b-6cd509060105" />
 </p>
 
 ---
@@ -47,7 +51,7 @@ A **Boot Volume** setting has been added to **Sound Settings**.
 This controls the volume level used when dArkOSen starts up.
 
 <p align="center">
-<img width="320" height="240" alt="sound-settings" src="https://github.com/user-attachments/assets/e9f3bbe5-fe26-448a-ab25-62e81ca9ef6e" />
+<img width="480" height="360" alt="sound-settings" src="https://github.com/user-attachments/assets/e9f3bbe5-fe26-448a-ab25-62e81ca9ef6e" />
 </p>
 
 ---
@@ -61,8 +65,8 @@ Several new options have been added to **Advanced Settings**.
 A **Joystick Deadzone** setting allows the deadzone applied to the analog sticks to be adjusted.
 
 <p align="center">
-<img width="320" height="240" alt="advanced-settings1" src="https://github.com/user-attachments/assets/95497daa-4857-4fa4-9d9e-004b0426f747" />
-<img width="320" height="240" alt="advanced-settings2" src="https://github.com/user-attachments/assets/1b57dfd2-8013-4169-9f68-8c1730576651" />
+<img width="480" height="360" alt="advanced-settings1" src="https://github.com/user-attachments/assets/95497daa-4857-4fa4-9d9e-004b0426f747" />
+<img width="480" height="360" alt="advanced-settings2" src="https://github.com/user-attachments/assets/1b57dfd2-8013-4169-9f68-8c1730576651" />
 </p>
 
 ### Date & Time
@@ -96,7 +100,7 @@ A complete **Network Settings** menu has been integrated into EmulationStation.
 Contributions to the Network Settings integration were made by **@Jason3x** and **@lcdyk0517**.
 
 <p align="center">
-<img width="320" height="240" alt="network-settings" src="https://github.com/user-attachments/assets/ec458756-cec3-45ec-a92e-56496bda978a" />
+<img width="480" height="360" alt="network-settings" src="https://github.com/user-attachments/assets/ec458756-cec3-45ec-a92e-56496bda978a" />
 </p>
 
 The menu provides access to the primary network-related tools and configuration options without having to launch separate scripts.
@@ -157,7 +161,7 @@ A dedicated **Performance Settings** menu has been added to EmulationStation.
 This work includes contributions from **@lcdyk0517**.
 
 <p align="center">
-<img width="320" height="240" alt="performance-settings" src="https://github.com/user-attachments/assets/7bf27310-ff78-480f-85a8-dd4fdc8b9744" />
+<img width="480" height="360" alt="performance-settings" src="https://github.com/user-attachments/assets/7bf27310-ff78-480f-85a8-dd4fdc8b9744" />
 </p>
 
 ### CPU Manager Integration
@@ -189,7 +193,7 @@ A **Network Icon** option has been added to the UI Settings.
 Contributed by **@Jason3x**.
 
 <p align="center">
-<img width="320" height="240" alt="UI-settings" src="https://github.com/user-attachments/assets/51386b69-a0bb-4e49-8263-56c4de1f4d57" />
+<img width="480" height="360" alt="UI-settings" src="https://github.com/user-attachments/assets/51386b69-a0bb-4e49-8263-56c4de1f4d57" />
 </p>
 
 ---
@@ -228,18 +232,3 @@ The service uses minimal system resources and can be disabled from:
 **Main Menu → Network Settings → WIFI MONITOR SERVICE**
 
 ---
-
-# Feature Screenshots
-
-Screenshots of the new EmulationStation features are below.
-
-<p align="center">
-<img width="320" height="240" alt="main-menu" src="https://github.com/user-attachments/assets/7feeb6f7-8491-4972-a96f-1b4468697b43" />
-<img width="320" height="240" alt="display-settings" src="https://github.com/user-attachments/assets/2fa33912-5763-4eaf-ac1d-f2e4c698e7cc" />
-<img width="320" height="240" alt="UI-settings" src="https://github.com/user-attachments/assets/08ca98dc-fd13-4b9b-bc21-728fb127ed46" />
-<img width="320" height="240" alt="network-settings" src="https://github.com/user-attachments/assets/eff454a4-6959-4852-8430-13ab0025524c" />
-<img width="320" height="240" alt="sound-settings" src="https://github.com/user-attachments/assets/ea8b675d-5d7e-4e51-8114-1a32481fff05" />
-<img width="320" height="240" alt="performance-settings" src="https://github.com/user-attachments/assets/d8e93d19-0056-44b4-a759-d8f8424b0d9d" />
-<img width="320" height="240" alt="advanced-settings1" src="https://github.com/user-attachments/assets/25a15d3c-00ee-4dc9-831a-5f14d0342ef7" />
-<img width="320" height="240" alt="advanced-settings2" src="https://github.com/user-attachments/assets/42c54ecd-3753-484e-9d0d-e09c52b2bd08" />
-</p>
