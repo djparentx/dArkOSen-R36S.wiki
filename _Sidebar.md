@@ -13,6 +13,8 @@
 - [Recovery](https://github.com/djparentx/dArkOSen-R36S/wiki/System-Recovery)
 - [Root Access](https://github.com/djparentx/dArkOSen-R36S/wiki/System-Wide-Root-Access)
 - [Dual SD Cards](https://github.com/djparentx/dArkOSen-R36S/wiki/Dual-SD-Cards)
+- [SaveSync](https://github.com/djparentx/dArkOSen-R36S/wiki/SaveSync)
+- [BatteryPlus](https://github.com/Mikhailzrick/knubat.components)
 - [Contributors](https://github.com/djparentx/dArkOSen-R36S/wiki/Contributors)
 - [Music Credits](https://github.com/djparentx/dArkOSen-R36S/wiki/Music-Credits)
 - [About dArkOSen](https://github.com/djparentx/dArkOSen-R36S/wiki/About-dArkOSen)
