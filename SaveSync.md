@@ -1,4 +1,4 @@
-SaveSync is an automated service that automatically synchronizes RetroArch and standalone emulator game saves between your R36 device and a shared folder on a Windows PC over your local network. SaveSync does not require an account or subscription, everything is managed locally on the host device.
+SaveSync is an automated service that automatically synchronizes RetroArch and standalone emulator game saves between your R36 device and a shared folder on a PC over your local network. SaveSync does not require an account or subscription, everything is managed locally on the host device.
 
 ### Supported Protocols (thanks to @lcdyk)
 - SMB
