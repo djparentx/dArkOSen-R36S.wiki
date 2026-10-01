@@ -23,7 +23,7 @@ More information can be found in the **[dArkOS Emulator Wiki](https://github.com
 
 ---
 
-# Advanced DraStic (Nintendo DS) — dArkOSen addition
+# Advanced DraStic (Nintendo DS)
 
 [github.com/trngaje/advanced_drastic](https://github.com/trngaje/advanced_drastic)
 
@@ -33,7 +33,7 @@ More information can be found in the **[dArkOS Emulator Wiki](https://github.com
 
 ---
 
-# DuckStation (PlayStation 1) [currently not working]
+# DuckStation 0.1-4919 (PlayStation 1)
 
 [github.com/stenzek/duckstation](https://github.com/stenzek/duckstation)
 
@@ -134,7 +134,7 @@ More information can be found in the **[dArkOS Emulator Wiki](https://github.com
 
 ---
 
-# ScummVM (point-and-click adventure engine)
+# ScummVM 2026.3.0 (point-and-click adventure engine)
 
 [github.com/scummvm/scummvm](https://github.com/scummvm/scummvm) · [scummvm.org](https://www.scummvm.org/)
 
