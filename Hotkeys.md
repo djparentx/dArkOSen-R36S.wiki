@@ -44,6 +44,24 @@ System hotkeys are global and always active. The system hotkeys are also univers
 
 ---
 
+## Duckstation Hotkeys
+
+| FUNCTION | HOTKEY COMBO |
+| :-- | :-- |
+| Save screenshot | Select + A |
+| Reset system | Select + B |
+| Open/close Quick Menu | Select + X |
+| Toggle widescreen | Select + Y |
+| Load state | Select + L1 |
+| Save state | Select + R1 |
+| Next save-state slot | Select + D-pad Up |
+| Previous save-state slot | Select + D-pad Down |
+| Toggle rewind | Select + D-pad Left |
+| Toggle fast-forward | Select + D-pad Right |
+| Exit emulator | Select + Start (hold) |
+
+---
+
 ## Mupen64Plus Hotkeys
 
 | FUNCTION | HOTKEY COMBO |
