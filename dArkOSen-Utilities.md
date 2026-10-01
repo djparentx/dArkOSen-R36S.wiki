@@ -80,7 +80,7 @@ This utility is useful when creating or replacing custom loading animations with
 
 R36 Boot Volume is a system service that establishes the console's audio volume during boot.
 
-The default boot volume is **60%**.
+The default boot volume is **45%**.
 
 The setting can also be changed to `<default>`, which allows the system to use its normal system-controlled boot volume instead.
 
