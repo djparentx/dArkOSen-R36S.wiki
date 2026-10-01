@@ -19,6 +19,7 @@ System hotkeys are global and always active. The system hotkeys are also univers
 | Battery Level | Select + R3 |
 | Toggle Wifi | Select + L1 |
 | Toogle Bluetooth | Select + R1 |
+| Sync SaveSync | L3 + A |
 
 \* Gamma adjustments made using hotkeys always reset to the default setting after a reboot.
 
