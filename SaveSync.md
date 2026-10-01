@@ -64,6 +64,21 @@ The SaveSync script checks for a network connection before attempting synchroniz
 ```text
 /home/ark/.config/savesync.log
 ```
+---
+
+## Fast Sync
+
+Fast Sync provides faster game-end synchronization by synchronizing only the console that was just played.
+
+When enabled, SaveSync uses a local cache to track previously synchronized content and avoid unnecessary transfers.
+
+### Game-End Synchronization
+
+When a game exits, SaveSync can synchronize only the system that was played:
+
+```text
+savesync.sh --game-end <system>
+```
 
 ---
 
