@@ -69,6 +69,12 @@ PortMaster itself can be accessed normally from EmulationStation.
 
 ---
 
+# Logarithmic Volume Curve
+
+dArkOSen is louder in the mid-range than the standard dArkOS kernel due to a custom log curve, resulting in a more useful volume range.
+
+---
+
 # Volume Resume Fix
 
 dArkOSen includes a system-level fix for the loud audio pop that can occur when the console resumes from sleep.
