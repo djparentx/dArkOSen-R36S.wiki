@@ -294,3 +294,46 @@ The project does not claim that other raw-image writers are technically incapabl
 It does claim that **dArkOSen installations created with them are unsupported.**
 
 If you want a supported installation, use Rufus.
+
+---
+
+### Having trouble?
+
+If your R36S is not booting or behaving unexpectedly after flashing, verify the SD card before troubleshooting the device. A bad or incomplete flash can cause problems that look like hardware or software issues.
+
+On Linux, you can compare the hash of the original image with the hash of the same number of bytes read back from the SD card.
+
+First, get the exact size of the image:
+
+```bash
+stat -c '%s' ./dArkOSen.img
+```
+
+Then calculate the SHA-256 hash of the original image:
+
+```bash
+sha256sum ./dArkOSen.img
+```
+
+Finally, read exactly that many bytes from the SD card and calculate its hash:
+
+```bash
+sudo head -c IMAGE_SIZE /dev/sdX | sha256sum
+```
+
+Replace `IMAGE_SIZE` with the size returned by `stat`, and `/dev/sdX` with the device representing your SD card.
+
+For example:
+
+```text
+Image size: 7930380288
+Image hash:  <hash>
+SD card hash: <hash>
+```
+
+**The two hashes must match exactly.**
+
+If they do not match, the image on the SD card is not identical to the original image. Reflash the card and verify it again before troubleshooting the R36S.
+
+> **Note:** Reading the entire image back from the SD card can take several minutes. Make sure `/dev/sdX` is the correct SD card before running the command.
+
