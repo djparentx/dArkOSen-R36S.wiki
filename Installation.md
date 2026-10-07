@@ -297,7 +297,7 @@ If you want a supported installation, use Rufus.
 
 ---
 
-### Having trouble?
+## Having trouble?
 
 If your R36S is not booting or behaving unexpectedly after flashing, verify the SD card before troubleshooting the device. A bad or incomplete flash can cause problems that look like hardware or software issues.
 
