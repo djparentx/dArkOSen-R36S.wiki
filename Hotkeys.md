@@ -71,3 +71,21 @@ System hotkeys are global and always active. The system hotkeys are also univers
 | Save State | Select + R2 |
 | Load State | Select + L2 |
 | Pause | Select + A |
+
+---
+
+## DSperate Hotkeys
+
+| FUNCTION | HOTKEY COMBO |
+| :--- | :--- |
+| Quit DSperate | Select + Start |
+| Menu | Select + X |
+| Fast Forward (hold) | Select + D-Pad Up |
+| Save State | Select + R2 |
+| Load State | Select + L2 |
+| Next Save Slot | Select + D-Pad Right |
+| Previous Save Slot | Select + D-Pad Left |
+| Next Screen Layout | Select + B |
+| Previous Screen Layout | Select + A |
+| Swap Screens | Select + Y |
+| Microphone (hold) | L3 |
