@@ -53,8 +53,8 @@ System hotkeys are global and always active. The system hotkeys are also univers
 | Reset system | Select + B |
 | Open/close Quick Menu | Select + X |
 | Toggle widescreen | Select + Y |
-| Load state | Select + L1 |
-| Save state | Select + R1 |
+| Load state | Select + L2 |
+| Save state | Select + R2 |
 | Next save-state slot | Select + D-pad Up |
 | Previous save-state slot | Select + D-pad Down |
 | Toggle rewind | Select + D-pad Left |
