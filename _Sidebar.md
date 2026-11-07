@@ -2,6 +2,7 @@
 
 - [Introduction](https://github.com/djparentx/dArkOSen-R36S/wiki)
 - [Installation](https://github.com/djparentx/dArkOSen-R36S/wiki/Installation)
+- [Compatibility List](https://github.com/djparentx/dArkOSen-R36S/wiki/Compatibility-List)
 - [dArkOSen Utilities](https://github.com/djparentx/dArkOSen-R36S/wiki/dArkOSen-Utilities)
 - [dArkOSen Features](https://github.com/djparentx/dArkOSen-R36S/wiki/dArkOSen-Features)
 - [EmulationStation](https://github.com/djparentx/dArkOSen-R36S/wiki/EmulationStation)
