@@ -97,10 +97,11 @@ Currently supported devices include:
 * R36H ProMax
 * R45H
 * R46H
+* R50H
 
-## Clones are not supported
+## Clones are now supported
 
-dArkOSen is **not compatible with clone devices**, including models such as:
+dArkOSen is now compatible with some clone devices, including models such as:
 
 * G80CA
 * Soy Sauce
